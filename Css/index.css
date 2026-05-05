@@ -1,0 +1,388 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+}
+
+/* Хедер */
+.header {
+  border: 1px solid #69724F;
+  padding: 20px 30px;
+}
+
+/* Контейнер */
+.container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* Лого */
+.logo {
+  width: 90px;
+  margin-left: 90px;
+}
+
+
+.nav {
+  display: flex;
+  gap: 40px;
+}
+
+.nav a {
+  text-decoration: none;
+  color: #666363;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.nav a:hover {
+  opacity: 0.7;
+}
+
+/* Кнопка */
+.donate-btn {
+  background-color: #69724F;
+  color: white;
+  border: none;
+  padding: 30px 60px;
+  font-size: 16px;
+  font-weight: 600px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.donate-btn:hover {
+  opacity: 0.85;
+}
+
+.fon {
+  position: absolute;
+  width: 1777px;
+  height: 900px;
+  left: 0px;
+  top: 134px;
+}
+
+.kkk {
+  position: absolute;
+  left: 502px;
+  top: 210px;
+  width: 1275px;
+  height: 100px;
+  background-color: #69724F;
+  color: white;
+}
+
+.pup {
+  position: absolute;
+  top: 30px;
+  left: 50px;
+}
+
+.BG {
+  font-family: "Lora", serif;
+  position: absolute;
+  left: 200px;
+  top: 230px;
+  width: 100px;
+  color: #666363;
+}
+
+.ZZ {
+  position: absolute;
+  width: 150px;
+  top: 400px;
+  left: 180px;
+
+  text-align: center;
+  color: #666363;
+}
+
+.aa {
+  font-family: "Lora", serif;
+  color: #666363;
+  text-align: left;
+  position: absolute;
+  left: 500px;
+  top: 350px;
+
+  width: 1100px;
+}
+
+.hr1 {
+  position: absolute;
+  top: 440px;
+  left: 1000px;
+}
+
+.aa2 {
+  font-family: "Lora", serif;
+  color: #666363;
+  text-align: left;
+  position: absolute;
+  left: 500px;
+  top: 480px;
+
+  width: 1100px;
+}
+
+.card1 {
+  position: absolute;
+  width: 300px;
+  height: 484px;
+  top: 1258px;
+  left: 250px;
+}
+
+.card2 {
+  position: absolute;
+  width: 300px;
+  height: 484px;
+  top: 1258px;
+  left: 600px;
+}
+
+.card3 {
+  position: absolute;
+  width: 300px;
+  height: 484px;
+  top: 1258px;
+  left: 950px;
+}
+
+.card4 {
+  position: absolute;
+  width: 300px;
+  height: 484px;
+  top: 1258px;
+  left: 1300px;
+}
+
+.cardzag {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 5vh;
+  font-family: "Lora", serif;
+}
+
+.cardtext {
+  color: #666363;
+  font-family: "Lora", serif;
+}
+
+.pupupu {
+  font-family: "Lora", serif;
+
+  position: absolute;
+  top: 1130px;
+  left: 740px;
+}
+
+.hr2 {
+  position: absolute;
+  top: 1180px;
+  left: 810px;
+}
+
+.wsjdnfg {
+  position: absolute;
+  top: 2000px;
+  width: 1777px;
+  left: 0px;
+}
+
+.pupupu2 {
+  position: absolute;
+  top: 1850px;
+  left: 750px;
+  font-family: "Lora", serif;
+}
+
+.hr3 {
+  position: absolute;
+  top: 1920px;
+  left: 780px;
+}
+
+.vvod1 {
+  position: absolute;
+  width: 300px;
+  height: 50px;
+  top: 2150px;
+  left: 730px;
+}
+
+.vvod2 {
+  position: absolute;
+  width: 300px;
+  height: 50px;
+  top: 2250px;
+  left: 730px;
+}
+
+.burmalda {
+  font-family: "Lora", serif;
+  position: absolute;
+  top: 2090px;
+  left: 690px;
+}
+
+.tgsbr {
+  position: absolute;
+  width: 150px;
+  height: 40px;
+  top: 2350px;
+  left: 810px;
+  background-color: white;
+  border: 1px solid black;
+}
+
+.nechem {
+  font-family: "Lora", serif;
+  position: absolute;
+  top: 2600px;
+  left: 675px;
+}
+
+.piramida {
+  position: absolute;
+  top: 2700px;
+  left: 200px;
+}
+
+.tvari {
+  position: absolute;
+  top: 3500px;
+  left: 0px;
+  width: 1779px;
+  height: 90px;
+  background-color: #69724F;
+}
+
+.hgfrfbgn {
+  position: absolute;
+  top: 25px;
+  left: 720px;
+  color: white;
+}
+
+.mellstroy1 {
+  display: flex;
+  gap: 40px;
+  align-items: stretch;
+  padding: 30px;
+  margin-top: 3600px;
+
+}
+
+/* Картинка */
+.fotogovna {
+  width: 50%;
+  object-fit: cover;
+}
+
+/* Текстовый блок */
+.qwertyuio {
+  width: 50%;
+  border: 2px solid #69724F;
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+/* Заголовок */
+.asdfghj {
+  font-family: "Lora", serif;
+  /* как на макете */
+  font-size: 32px;
+  margin-bottom: 20px;
+}
+
+/* Текст */
+.werfghbv {
+  font-family: "Lora", sans-serif;
+  color: #666363;
+  line-height: 1.6;
+  font-size: 16px;
+}
+
+.mellstroy2 {
+  display: flex;
+  gap: 40px;
+  align-items: stretch;
+  padding: 30px;
+
+
+}
+
+.mellstroy3 {
+  display: flex;
+  gap: 40px;
+  align-items: stretch;
+  padding: 30px;
+
+
+}
+
+.mellstroy4 {
+  display: flex;
+  gap: 40px;
+  align-items: stretch;
+  padding: 30px;
+
+
+}
+
+.hr4{
+  position: absolute;
+  top: 6000px;
+  width: 1779px;
+  background-color: #69724F;
+
+}
+
+.fakebook{
+  position: absolute;
+  top: 6100px;
+  left: 600px;
+}
+
+.soup{
+  position: absolute;
+  top: 6100px;
+  left: 830px;
+}
+
+.doup{
+  position: absolute;
+  top: 6100px;
+  left: 1060px;
+}
+
+.ruke{
+  position: absolute;
+  top: 6050px;
+  left: 1581px;
+}
+
+.footer{
+  position: absolute;
+  top: 6200px;
+  left: 0px;
+  width: 1779px;
+  height: 60px;
+  background-color: #69724F;
+}
+
+.mmmm{
+  position: absolute;
+  left: 850px;
+  top: 20px;
+}
